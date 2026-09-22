@@ -1,45 +1,36 @@
 # YOLOv8 Disease Detection Model
 
-## Purpose
-
-This model was trained to identify diseases in Bell Pepper leaves for precision agriculture applications.
-
 ## Model
-
-YOLOv8
+YOLOv8n
 
 ## Framework
+Ultralytics / PyTorch
 
-Ultralytics YOLOv8
+## Input
+256 × 256 RGB image
 
-## Input Size
+## Task
+Object Detection
 
-256 x 256
+## Classes
+- Bell_Pepper_Bacterial_Spot
+- Black_rot
+- Esca
+- Grape_leaf_Blight
+- Healthy_Bell_Pepper
+- Healthy_Corn_Leaf
+- Healthy_Grape_Leaf
+- Healthy_Potato_Leaf
+- Potato_Early_Blight
+- Potato_Late_Blight
 
 ## Confidence Threshold
-
 0.7
 
 ## Output
-
-The model predicts:
-
-- Diseased Leaf
-- Healthy Leaf
+- Class
+- Confidence
+- Bounding box
 
 ## Deployment
-
-The trained model is deployed on:
-
-- Raspberry Pi
-- Flask Monitoring Application
-- Precision Spraying Drone System
-
-## Application
-
-The prediction results are used to:
-
-1. Detect affected crops
-2. Generate visual bounding boxes
-3. Trigger spray decisions
-4. Assist precision farming operations
+Raspberry Pi / Flask monitoring prototype
